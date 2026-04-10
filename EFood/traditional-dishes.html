@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traditional Dishes - Ethio Food</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="assets/Logo/circle-e.svg" alt="Ethio Food Logo" class="logo-icon">
+                <span class="logo-text">Ethio Food</span>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="menu.html" class="nav-link">Menu</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="traditional-dishes.html" class="nav-link active">Traditional Dishes</a></li>
+                    <li><a href="cultural-stories.html" class="nav-link">Cultural Stories</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="header-icons">
+                    <button class="icon-btn" id="userBtn" aria-label="User Profile">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </button>
+                    <button class="icon-btn" id="themeBtn" aria-label="Toggle Theme">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="5"></circle>
+                        </svg>
+                    </button>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                    <img src="assets/Icon/bars-staggered.svg" alt="Menu">
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Traditional Dishes Section -->
+    <section class="traditional-dishes-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-black">Traditional</span> <span class="title-red">Dishes</span>
+            </h2>
+            <div class="traditional-dishes-wrapper">
+            <div class="traditional-hero">
+                <div class="traditional-hero-left">
+                    <h3 class="traditional-hero-title">it's not just food, it's an Experience.</h3>
+                    <div class="traditional-buttons">
+                        <a href="menu.html" class="btn btn-primary">View Menu</a>
+                        <a href="contact.html" class="btn btn-secondary">Book A Table</a>
+                    </div>
+                    <div class="reviews-section">
+                        <span class="reviews-label">Reviews</span>
+                        <div class="review-avatars">
+                            <div class="avatar"></div>
+                            <div class="avatar"></div>
+                            <div class="avatar"></div>
+                            <div class="avatar"></div>
+                        </div>
+                        <div class="stars">
+                            <img src="assets/Icon/star.svg" alt="Star" class="star-icon">
+                            <img src="assets/Icon/star.svg" alt="Star" class="star-icon">
+                            <img src="assets/Icon/star.svg" alt="Star" class="star-icon">
+                            <img src="assets/Icon/star.svg" alt="Star" class="star-icon">
+                            <img src="assets/Icon/star.svg" alt="Star" class="star-icon">
+                        </div>
+                    </div>
+                </div>
+                <div class="traditional-hero-right">
+                    <img src="assets/Image/Traditional Food/Ethiopian coffee.jpeg" alt="Ethiopian Coffee Ceremony" class="coffee-image">
+                </div>
+            </div>
+            <div class="traditional-dishes-carousel">
+                <button class="carousel-btn carousel-btn-left" id="prevBtn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M15 18l-6-6 6-6"/>
+                    </svg>
+                </button>
+                <div class="dishes-grid" id="dishesGrid">
+                    <div class="dish-card">
+                        <div class="dish-image-wrapper">
+                            <img src="assets/Image/Traditional Food/tradition.jpeg" alt="Tihelo" class="dish-card-image">
+                            <button class="cart-icon-overlay">
+                                <img src="assets/Icon/cart-arrow-down.svg" alt="Add to Cart">
+                            </button>
+                        </div>
+                        <h4 class="dish-name">Tihelo</h4>
+                        <p class="dish-origin">Tigray's Food</p>
+                        <p class="dish-price">400 Br</p>
+                    </div>
+                    <div class="dish-card">
+                        <div class="dish-image-wrapper">
+                            <img src="assets/Image/Traditional Food/tradition1.jpeg" alt="Chechebsa" class="dish-card-image">
+                            <button class="cart-icon-overlay">
+                                <img src="assets/Icon/cart-arrow-down.svg" alt="Add to Cart">
+                            </button>
+                        </div>
+                        <h4 class="dish-name">Chechebsa</h4>
+                        <p class="dish-origin">Oromo's Food</p>
+                        <p class="dish-price">400 Br</p>
+                    </div>
+                    <div class="dish-card">
+                        <div class="dish-image-wrapper">
+                            <img src="assets/Image/Traditional Food/tradition2.jpeg" alt="Ayibe" class="dish-card-image">
+                            <button class="cart-icon-overlay">
+                                <img src="assets/Icon/cart-arrow-down.svg" alt="Add to Cart">
+                            </button>
+                        </div>
+                        <h4 class="dish-name">Ayibe</h4>
+                        <p class="dish-origin">Amhara's Food</p>
+                        <p class="dish-price">400 Br</p>
+                    </div>
+                    <div class="dish-card">
+                        <div class="dish-image-wrapper">
+                            <img src="assets/Image/Traditional Food/tradition4.jpeg" alt="Kitfo" class="dish-card-image">
+                            <button class="cart-icon-overlay">
+                                <img src="assets/Icon/cart-arrow-down.svg" alt="Add to Cart">
+                            </button>
+                        </div>
+                        <h4 class="dish-name">Kitfo</h4>
+                        <p class="dish-origin">Gurage's Food</p>
+                        <p class="dish-price">400 Br</p>
+                    </div>
+                </div>
+                <button class="carousel-btn carousel-btn-right" id="nextBtn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 18l6-6-6-6"/>
+                    </svg>
+                </button>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
